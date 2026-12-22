@@ -21,15 +21,14 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
 ### 데이터 분석
-![EDA](https://img.shields.io/badge/EDA-555555?style=flat-square)
+- 데이터 정제 및 전처리
+- 탐색적 데이터 분석(EDA)을 통한 데이터 특성 파악
+- 주요 지표와 데이터 패턴 비교·분석
 
 ### 통계 분석
-![가설검정](https://img.shields.io/badge/가설검정-555555?style=flat-square)
-![상관분석](https://img.shields.io/badge/상관분석-555555?style=flat-square)
-![회귀분석](https://img.shields.io/badge/회귀분석-555555?style=flat-square)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 
-t검정 · 분산분석 · 카이제곱 검정 · 상관분석 · 회귀분석 실습
+가설검정 · 상관분석 · 회귀분석
 
 ### 데이터 시각화
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
